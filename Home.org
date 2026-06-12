@@ -2,11 +2,11 @@ Welcome to the R-GSOC wiki, which will be the central hub of
 information about the R Project participation in the Google Summer of
 Code (GSoC). 
 
-The goal of R in GSOC is to train people how to write R packages, including new packages, and contributing to existing packages.
+The goal of R in GSOC is to train people how to write new R packages, and how to contribute to existing R packages.
 
 Administrators are Toby Dylan Hocking
 <toby.hocking@r-project.org>, Brian Peterson
-<brian.peterson@r-project.org>, Vijay Barve <vijay.barve@gmail.com>, Narayani Barve <TODO>.
+<brian.peterson@r-project.org>, Vijay Barve <vijay.barve@gmail.com>, 
 Everyone who wants to participate in Google Summer of Code
 with R should
 - first please read the [[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] so you know how GSOC works,
@@ -27,13 +27,13 @@ See: [[table of proposed coding projects]]
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: 
 | When   | What                                                        |
 |--------+-------------------------------------------------------------|
-| 3 Feb  | Org app deadline                                            |
-| 19 Feb  | Orgs announced; Begin telling potential students about GSOC |
-| 31 Mar  | Contributor application deadline                            |
-| 21 Apr  | Proposal Rankings due                                       |
-| 1-24 May  | Bonding period                                              |
-| 25 May  | Coding begins                                               |
-| 10 July | Mentors submit Midterm evals                                |
-| 31 Aug  | Mentors submit Final evals                                  |
-| 9 Nov  | Extended deadline final evals due (not recommended)         |
+| Feb  | Org app deadline                                            |
+|  Feb  | Orgs announced; Begin telling potential students about GSOC |
+|  Mar  | Contributor application deadline                            |
+|  Apr  | Proposal Rankings due                                       |
+|  May  | Bonding period                                              |
+|  May  | Coding begins                                               |
+|  July | Mentors submit Midterm evals                                |
+|  Aug  | Mentors submit Final evals                                  |
+|  Nov  | Extended deadline final evals due (not recommended)         |
 
