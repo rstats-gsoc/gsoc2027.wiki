@@ -11,7 +11,7 @@ previous GSOC projects are Susan VanderPlas (2013), Carson Sievert
 (2014), Tony Tsai (2015), Kevin Ferris (2015), Faizan Khan
 (2016-2017), Vivek Kumar (2018), Himanshu Singh (2020), Yufan Fei
 (2022-2023), Jocelyn Chen (2023), Siddesh Deodhar (2024), Suhaani
-Agarwal (2025), Biplab Sutradhar (2025).
+Agarwal (2025), Biplab Sutradhar (2025), Nishita Shah (2026), Gaurav Chaudhary (2026).
 
 [[https://animint-manual-en.netlify.app/ch02/][The animint2 manual]] is the definitive reference on how to design data
 visualizations using animint2.
@@ -59,8 +59,6 @@ For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/
 
 The goal of this GSOC project is to implement new features for animint2 in order to
 
-- [[https://github.com/animint/animint2/issues/252][draw holes in a polygon]], using =geom_polygon(aes(subgroup))=.
-- fix ci race conditions (R coverage and JS coverage jobs sometimes run pages tests at the same time, causing github api error).
 - [[https://github.com/animint/animint2/issues/258][Move getCommonChunk() to C++]] for big constant factor speedups at data viz compile time.
 - Previously Faizan implemented updating of axes/legends after
   changing the currently displayed data subset. Currently the
