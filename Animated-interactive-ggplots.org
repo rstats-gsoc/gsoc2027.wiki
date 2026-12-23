@@ -173,4 +173,4 @@ Contributors, please post a link to your test results here.
  - Aasma Gupta -- [[https://aasmagupta.github.io/newton-rhapson-method/][Newton-Raphson Method]] | [[https://github.com/AasmaGupta/newton-rhapson-method][GitHub]] | [[https://github.com/AasmaGupta/newton-rhapson-method/blob/main/medium.r][Source]]
  - *Rounak Das* -- [[https://github.com/AZ9tumas/r-testing/blob/main/README.md][Solutions]] | [[https://github.com/AZ9tumas][Github]]
  - *Hargun Kaur* -- [[https://github.com/hargun144/animint2-test][Solutions]] | [[https://github.com/hargun144][Github]]
- - *Aditi Sah* -- [[https://aditisah05.github.io/animint2-easy-viz/][Visualization]] | [[https://github.com/AditiSah05/animint2-gsoc-tests][Source]] | [[https://github.com/AditiSah05][GitHub]]
+ - *Aditi Sah* -- [[https://aditisah05.github.io/animint2-gallery/][Animation Gallery]] | [[https://github.com/AditiSah05/animint2-gsoc-tests][Source]] | [[https://github.com/AditiSah05][GitHub]]
